@@ -19,8 +19,6 @@
 /dist/
 
 # Environment variables and secrets
-.env
-.env.*
 !.env.example
 *.pem
 *.key
@@ -58,7 +56,6 @@ next-env.d.ts
 /temp/
 
 # IDE and editor local settings
-.vscode/*
 !.vscode/extensions.json
 .idea/
 *.iml
@@ -69,3 +66,4 @@ next-env.d.ts
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+config.bat
