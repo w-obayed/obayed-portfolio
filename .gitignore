@@ -8,9 +8,11 @@
 !.yarn/releases
 !.yarn/versions
 
-# Next.js build output
+# Next.js & OpenNext build output
 /.next/
 /out/
+/.open-next/
+/.wrangler/
 
 # Production build directories
 /build/
